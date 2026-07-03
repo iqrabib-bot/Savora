@@ -1,5 +1,9 @@
 # Savora: Speech-Enabled Smart Recipe Assistant & Meal Planner
-Video Link:https://drive.google.com/file/d/1Ml0r-n0hWJ2yWgHwKAUDu7jUNzRHwo9S/view?usp=sharing
+
+
+https://github.com/user-attachments/assets/c4be560e-484d-4f3e-a406-3670f17b95a3
+
+
 Savora is a responsive native Android application designed to bridge the gap between production-grade Generative AI models and low-latency mobile user experience. Built with Kotlin, it delivers on-device intelligent orchestration by integrating the Google Gemini API for dynamic meal planning and the CalorieNinjas API for real-time macro-nutrition profiling.
 
 ---
