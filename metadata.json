@@ -1,0 +1,6 @@
+{
+  "name": "Savora",
+  "description": "Smart Recipe Finder & Meal Planner with nutrition analytics, offline-first favorites, and weekly meal scheduler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
